@@ -1,5 +1,3 @@
-[![New Collectives. A forum for the institutions we’ll build with AI.](https://raw.githubusercontent.com/new-collectives/.github/main/profile/assets/new-collectives.png)](https://newcollectives.org/)
-
 We bring researchers, builders, and organizers together to study how people and AI agents work in groups. Who decides what a group should do? Who checks its work? We explore these questions through research, software, and public talks.
 
 - **Commons** gives people and their agents a place to take on shared tasks and review each other’s work. [Explore Commons](https://commons.diy/)
